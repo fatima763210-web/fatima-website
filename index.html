@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكانة المرأة في الإسلام</title>
+<meta name="description" content="مكانة المرأة في الإسلام ومظاهر تكريمها بأدلتها من القرآن والسنة">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{
+  --ground:#F4EEE3; --sand:#EBE2D2; --paper:#FBF8F2; --line:#D8CBB4;
+  --ink:#2B231C; --text:#3A2F25; --brown:#6B5B49; --gold:#B08D45; --light:#F7F1E6;
+  --display:'Amiri','Noto Naskh Arabic',serif;
+  --body:'IBM Plex Sans Arabic','Tajawal',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.85}
+h1,h2,h3,p,ul{margin:0}
+a{color:var(--brown);text-decoration:none}
+a:hover{color:var(--ink);text-decoration:underline}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{scroll-margin-top:16px}
+
+/* شريط التنقل */
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-size:24px;font-weight:700;color:var(--ink)}
+.topbar nav{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px}
+
+/* عناصر مشتركة */
+.pill{display:inline-block;background:var(--brown);color:var(--light);font-size:15px;font-weight:500;padding:4px 18px;border-radius:16px}
+.btn{display:inline-block;background:var(--ink);color:var(--light);font-size:17px;font-weight:500;padding:12px 28px;border-radius:18px}
+.btn:hover{color:var(--light);text-decoration:none;background:#40342a}
+.sec-head{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.sec-head h2{font-family:var(--display);font-size:42px;line-height:1.4;font-weight:700;color:var(--ink)}
+.sec-head p{max-width:640px}
+.cartouche{display:block}
+
+/* بيانات النشاط */
+.course{display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px 22px;font-size:16px;line-height:1.8}
+.course b{color:var(--ink);font-weight:600}
+.course .sub{color:var(--brown);font-size:15px}
+
+/* المدخل */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:40px 56px;padding:64px 0 72px}
+.hero-text{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(36px,5.2vw,60px);line-height:1.35;color:var(--ink);text-wrap:balance}
+.hero h1 span{color:var(--brown)}
+.hero p{font-size:19px;max-width:560px}
+.hero-art{flex:0 1 330px;min-width:0;width:100%;max-width:330px;display:flex;justify-content:center}
+.frame{position:relative;width:100%;max-width:320px;aspect-ratio:320/380}
+.frame svg{position:absolute;inset:0;width:100%;height:100%}
+.frame-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:0 20%;text-align:center}
+.frame-text small{font-size:14px;color:var(--brown);font-weight:500}
+.frame-text div{font-family:var(--display);font-size:30px;line-height:1.7;color:var(--ink)}
+
+/* قبل وبعد */
+.before{background:var(--sand);padding:72px 0}
+.before .wrap{display:flex;flex-direction:column;gap:36px}
+.cols{display:flex;flex-wrap:wrap;gap:20px}
+.panel{flex:1 1 440px;min-width:0;border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:22px}
+.panel h3{font-family:var(--display);font-size:30px;font-weight:700}
+.panel .item{display:flex;flex-direction:column;gap:6px}
+.panel .item b{font-weight:600}
+.panel.dark{background:#3A2F25;color:#D9CCB5}
+.panel.dark h3,.panel.dark b{color:var(--light)}
+.panel.light{background:var(--paper);border:1px solid var(--line)}
+.panel.light h3,.panel.light b{color:var(--ink)}
+
+/* مظاهر التكريم */
+.honor{padding:80px 0}
+.honor .wrap{display:flex;flex-direction:column;gap:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--sand);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.card .pill{align-self:flex-start}
+.card h3{font-family:var(--display);font-size:27px;line-height:1.5;font-weight:700;color:var(--ink)}
+.card p{font-size:16px}
+.proof{margin-top:auto;display:flex;flex-direction:column;gap:6px}
+.proof q{quotes:none;font-family:var(--display);font-size:20px;line-height:1.8;color:var(--ink)}
+.proof span{font-size:14px;color:var(--brown)}
+
+/* الحديث الأبرز */
+.hadith{background:var(--ink);padding:72px 0}
+.hadith .wrap{max-width:880px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.hadith blockquote{margin:0;font-family:var(--display);font-size:clamp(32px,4.8vw,52px);line-height:1.6;color:var(--ground);font-weight:700}
+.hadith p{font-size:16px;color:#D9CCB5;max-width:640px}
+
+/* نساء صنعن الأثر */
+.women{padding:80px 0}
+.women .wrap{display:flex;flex-direction:column;gap:44px}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:28px 20px}
+.person{display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0;text-align:center}
+.badge{position:relative;width:92px;height:109px}
+.badge svg{position:absolute;inset:0;width:100%;height:100%}
+.badge span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:38px;font-weight:700;color:var(--ink)}
+.person .pill{padding:6px 16px}
+.person p{font-size:15px;line-height:1.8}
+
+/* أسئلة شائعة */
+.faq{background:var(--sand);padding:80px 0}
+.faq .wrap{display:flex;flex-direction:column;gap:36px}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.qa article{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.qa h3{font-family:var(--display);font-size:25px;line-height:1.5;font-weight:700;color:var(--ink)}
+.qa p{font-size:16px}
+
+/* الخلاصة */
+.end{padding:80px 0 56px}
+.end .wrap{display:flex;flex-direction:column;gap:44px}
+.end-row{display:flex;flex-wrap:wrap;gap:40px 56px}
+.end-text{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.sources{flex:1 1 380px;min-width:0;background:var(--brown);color:var(--ground);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.sources h3{font-family:var(--display);font-size:28px;font-weight:700;color:var(--light)}
+.sources ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:6px;font-size:16px}
+.sources p{font-size:14px;line-height:1.8;color:#E4D8C2}
+footer{border-top:1px solid var(--line);padding-top:24px;font-size:14px;color:var(--brown)}
+
+@media (max-width:600px){
+  .sec-head h2{font-size:34px}
+  .panel{padding:26px}
+  .card{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- الزخرفة المستخدمة في الصفحة -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="cart" d="M160 8C190 40 240 30 280 70C310 100 300 150 292 190C300 230 310 280 280 310C240 350 190 340 160 372C130 340 80 350 40 310C10 280 20 230 28 190C20 150 10 100 40 70C80 30 130 40 160 8Z"/>
+    <symbol id="diamonds" viewBox="0 0 44 12"><path d="M6 0L12 6L6 12L0 6Z M22 0L28 6L22 12L16 6Z M38 0L44 6L38 12L32 6Z" fill="#B08D45"/></symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand">مكانة المرأة في الإسلام</div>
+    <nav aria-label="أقسام الصفحة">
+      <a href="#before">قبل الإسلام وبعده</a>
+      <a href="#honor">مظاهر التكريم</a>
+      <a href="#women">نساء صنعن الأثر</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a href="#sources">المصادر</a>
+    </nav>
+  </header>
+
+  <main>
+  <div class="hero">
+    <div class="hero-text">
+      <div class="course">
+        <span><b>نشاط لمقرر:</b> الإسلام وبناء المجتمع · فصل 481</span>
+        <span class="sub"><b>إعداد الطالبة:</b> فاطمه عبدالرحمن الصايغ</span>
+      </div>
+      <span class="pill" style="font-size:16px;padding:6px 20px">الموضوع الثالث</span>
+      <h1>مكانة المرأة في الإسلام <span>ومظاهر تكريمها</span></h1>
+      <p>جاء الإسلام فجعل المرأة شريكة للرجل في التكليف والجزاء، وصان لها نفسها ومالها ورأيها، وأوصى بها بنتاً وأمّاً وزوجة. تعرض هذه الصفحة أبرز ملامح هذه المكانة بأدلتها من القرآن والسنة، ونماذج من نساء الصدر الأول.</p>
+      <a class="btn" href="#honor">ابدأ بمظاهر التكريم</a>
+    </div>
+    <div class="hero-art">
+      <div class="frame">
+        <svg viewBox="0 0 320 380" aria-hidden="true">
+          <use href="#cart" fill="#EBE2D2" stroke="#2B231C" stroke-width="7" stroke-linejoin="round"/>
+          <use href="#cart" fill="none" stroke="#B08D45" stroke-width="2.5" stroke-linejoin="round" transform="translate(160 190) scale(0.86) translate(-160 -190)"/>
+        </svg>
+        <div class="frame-text">
+          <small>سورة البقرة · الآية ٢٢٨</small>
+          <div>﴿وَلَهُنَّ مِثْلُ الَّذِي عَلَيْهِنَّ بِالْمَعْرُوفِ﴾</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </main>
+</div>
+
+<!-- قبل وبعد -->
+<section class="before" id="before">
+  <div class="wrap">
+    <div class="sec-head">
+      <svg width="44" height="12" aria-hidden="true"><use href="#diamonds"/></svg>
+      <h2>قبل الإسلام وبعده</h2>
+      <p>لفهم حجم التحول، يكفي أن نقارن بين أعراف شاعت في الجاهلية وبين ما قرره الوحي في شأن المرأة.</p>
+    </div>
+    <div class="cols">
+      <div class="panel dark">
+        <h3>في الجاهلية</h3>
+        <div class="item"><b>وأد البنات</b><p>كان بعض العرب يدفنون البنت حيّة خوف العار أو الفقر، وقد سجّل القرآن هذه الجريمة وأنكرها في سورة التكوير: «وَإِذَا الْمَوْءُودَةُ سُئِلَتْ بِأَيِّ ذَنبٍ قُتِلَتْ».</p></div>
+        <div class="item"><b>الحرمان من الميراث</b><p>لم يكن للمرأة نصيب فيما يتركه أقاربها، وكانت تُعامل عند بعضهم كأنها جزء من التركة.</p></div>
+        <div class="item"><b>زواج بلا رضاها</b><p>كانت تُزوَّج وتُمنع من الزواج وفق إرادة وليّها، من غير اعتبار لرأيها.</p></div>
+      </div>
+      <div class="panel light">
+        <h3>في الإسلام</h3>
+        <div class="item"><b>تحريم الوأد وتكريم البنت</b><p>جعل الإسلام قتل الأولاد جريمة، وجعل الإحسان إلى البنات طريقاً إلى الجنة وسِتراً من النار.</p></div>
+        <div class="item"><b>نصيب مفروض في الميراث</b><p>قال تعالى: «وَلِلنِّسَاءِ نَصِيبٌ مِّمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ»، ونهى عن وراثة النساء كرهاً: «لَا يَحِلُّ لَكُمْ أَن تَرِثُوا النِّسَاءَ كَرْهًا».</p></div>
+        <div class="item"><b>رضاها شرط في الزواج</b><p>اشترط الشرع استئذان المرأة، وأوجب لها المهر حقاً خالصاً.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- مظاهر التكريم -->
+<section class="honor" id="honor">
+  <div class="wrap">
+    <div class="sec-head">
+      <svg width="44" height="12" aria-hidden="true"><use href="#diamonds"/></svg>
+      <h2>ثمانية مظاهر لتكريم المرأة</h2>
+      <p>لكل مظهر منها دليله من الكتاب أو السنة، وهي تشمل المرأة في كل أدوارها: إنسانة، وبنتاً، وأمّاً، وزوجة، ومتعلمة، وصاحبة مال ورأي.</p>
+    </div>
+    <div class="grid">
+
+      <article class="card">
+        <span class="pill">الإنسانية والتكليف</span>
+        <h3>مساواة في الأصل والجزاء</h3>
+        <p>خُلق الرجل والمرأة من نفس واحدة، وخوطبا بالتكاليف نفسها، ووُعدا بالجزاء نفسه على العمل الصالح.</p>
+        <div class="proof"><q>﴿مَنْ عَمِلَ صَالِحًا مِنْ ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُ حَيَاةً طَيِّبَةً﴾</q><span>النحل: ٩٧</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">البنت</span>
+        <h3>رعايتها طريق إلى الجنة</h3>
+        <p>حوّل الإسلام ما كان يُعدّ عاراً إلى باب من أبواب الأجر، فمن أحسن تربية بناته كان قريباً من النبي ﷺ يوم القيامة.</p>
+        <div class="proof"><q>«مَنْ عَالَ جَارِيَتَيْنِ حَتَّى تَبْلُغَا جَاءَ يَوْمَ الْقِيَامَةِ أَنَا وَهُوَ» وضمّ أصابعه</q><span>رواه مسلم</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">الأم</span>
+        <h3>الأحق بحسن الصحبة</h3>
+        <p>سأل رجل النبي ﷺ عن أحق الناس بحسن صحبته، فكرر له الأم ثلاث مرات قبل أن يذكر الأب. وأوصى القرآن بالوالدين وذكر ما تتحمله الأم من حمل ووهن.</p>
+        <div class="proof"><q>«أُمُّكَ، ثُمَّ أُمُّكَ، ثُمَّ أُمُّكَ، ثُمَّ أَبُوكَ»</q><span>متفق عليه</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">الزوجة</span>
+        <h3>مودة ورحمة ومعاشرة بالمعروف</h3>
+        <p>جعل الله الزواج سكناً ومودة، وجعل معيار الخيرية في حسن معاملة الأهل، وبدأ النبي ﷺ بنفسه قدوةً في ذلك.</p>
+        <div class="proof"><q>«خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ، وَأَنَا خَيْرُكُمْ لِأَهْلِي»</q><span>رواه الترمذي · وانظر الروم: ٢١</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">المال والميراث</span>
+        <h3>ذمة مالية مستقلة</h3>
+        <p>للمرأة حق التملك والبيع والشراء والتصرف في مالها، ولها المهر حقاً خالصاً، ولها نصيب مقرر من الميراث، والإنفاق على الأسرة واجب على الرجل.</p>
+        <div class="proof"><q>﴿وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً﴾</q><span>النساء: ٤</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">العلم</span>
+        <h3>مجلس علم خاص بالنساء</h3>
+        <p>جاءت نساء إلى النبي ﷺ يشتكين أن الرجال غلبوهن على مجلسه، فخصّص لهن يوماً يعلّمهن فيه ويعظهن.</p>
+        <div class="proof"><p>وكانت عائشة وأم سلمة وغيرهما من أمهات المؤمنين مرجعاً في العلم للصحابة.</p><span>القصة في صحيح البخاري</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">الرأي والمشاركة</span>
+        <h3>رأيها يُسمع ويُعمل به</h3>
+        <p>في صلح الحديبية تردد الصحابة في التحلل من إحرامهم، فأشارت أم سلمة رضي الله عنها على النبي ﷺ أن يبدأ بنفسه، فأخذ بمشورتها وتبعه الناس. وبايع النبي ﷺ النساء كما بايع الرجال.</p>
+        <div class="proof"><q>﴿إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ﴾</q><span>الممتحنة: ١٢ · وخبر الحديبية في البخاري</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">حرية الاختيار</span>
+        <h3>لا زواج إلا برضاها</h3>
+        <p>قرر النبي ﷺ أن الزواج لا يصح من غير استئذان المرأة ومشاورتها، وهذا حق لها سواء كانت بكراً أو ثيّباً.</p>
+        <div class="proof"><q>«لَا تُنْكَحُ الْأَيِّمُ حَتَّى تُسْتَأْمَرَ، وَلَا تُنْكَحُ الْبِكْرُ حَتَّى تُسْتَأْذَنَ»</q><span>متفق عليه</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- الحديث الأبرز -->
+<section class="hadith" aria-label="حديث">
+  <div class="wrap">
+    <svg width="44" height="12" aria-hidden="true"><use href="#diamonds"/></svg>
+    <blockquote>«إِنَّمَا النِّسَاءُ شَقَائِقُ الرِّجَالِ»</blockquote>
+    <p>أي نظائرهم وأمثالهم في الخَلق والطبع والتكليف. رواه أبو داود والترمذي.</p>
+  </div>
+</section>
+
+<!-- نساء صنعن الأثر -->
+<section class="women" id="women">
+  <div class="wrap">
+    <div class="sec-head">
+      <svg width="44" height="12" aria-hidden="true"><use href="#diamonds"/></svg>
+      <h2>نساء صنعن الأثر</h2>
+      <p>لم تبقَ هذه المكانة نصوصاً مكتوبة، فقد شاركت النساء في التجارة والعلم والرأي والإسعاف، وتركن أثراً بقي بعدهن.</p>
+    </div>
+    <div class="people">
+      <div class="person">
+        <div class="badge"><svg viewBox="0 0 320 380" aria-hidden="true"><use href="#cart" fill="#EBE2D2" stroke="#2B231C" stroke-width="14" stroke-linejoin="round"/></svg><span>خ</span></div>
+        <span class="pill">خديجة بنت خويلد</span>
+        <p>تاجرة ذات مال، وأول من آمن بالنبي ﷺ، وساندت الدعوة بمالها ورأيها.</p>
+      </div>
+      <div class="person">
+        <div class="badge"><svg viewBox="0 0 320 380" aria-hidden="true"><use href="#cart" fill="#EBE2D2" stroke="#2B231C" stroke-width="14" stroke-linejoin="round"/></svg><span>أ</span></div>
+        <span class="pill">أم سلمة</span>
+        <p>أشارت على النبي ﷺ في الحديبية، فكان رأيها سبباً في حسم موقف عصيب.</p>
+      </div>
+      <div class="person">
+        <div class="badge"><svg viewBox="0 0 320 380" aria-hidden="true"><use href="#cart" fill="#EBE2D2" stroke="#2B231C" stroke-width="14" stroke-linejoin="round"/></svg><span>ع</span></div>
+        <span class="pill">عائشة بنت أبي بكر</span>
+        <p>من أكثر الصحابة رواية للحديث، وكان كبار الصحابة يسألونها في مسائل العلم.</p>
+      </div>
+      <div class="person">
+        <div class="badge"><svg viewBox="0 0 320 380" aria-hidden="true"><use href="#cart" fill="#EBE2D2" stroke="#2B231C" stroke-width="14" stroke-linejoin="round"/></svg><span>ر</span></div>
+        <span class="pill">الرُّفيدة الأسلمية</span>
+        <p>تذكر كتب السيرة أنها أقامت خيمة لمداواة الجرحى في الغزوات.</p>
+      </div>
+      <div class="person">
+        <div class="badge"><svg viewBox="0 0 320 380" aria-hidden="true"><use href="#cart" fill="#EBE2D2" stroke="#2B231C" stroke-width="14" stroke-linejoin="round"/></svg><span>ف</span></div>
+        <span class="pill">فاطمة الفهرية</span>
+        <p>يُنسب إليها تأسيس جامع القرويين في مدينة فاس سنة ٢٤٥هـ، وهو من أقدم مراكز التعليم المستمرة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- أسئلة شائعة -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <svg width="44" height="12" aria-hidden="true"><use href="#diamonds"/></svg>
+      <h2>أسئلة شائعة</h2>
+    </div>
+    <div class="qa">
+      <article>
+        <h3>هل ظلم الإسلام المرأة في الميراث؟</h3>
+        <p>تتفاوت الأنصبة بحسب درجة القرابة وقرب الوارث والأعباء المالية الملقاة عليه، وليس بحسب الذكورة والأنوثة وحدها. وللمرأة حالات ترث فيها مثل الرجل، كالأخ والأخت لأم لكل منهما السدس، وحالات ترث فيها أكثر منه، وأخرى ترث فيها ولا يرث نظيرها. ومع ذلك فنفقتها واجبة على غيرها، أما مالها فلها.</p>
+      </article>
+      <article>
+        <h3>هل تتصرف المرأة في مالها بنفسها؟</h3>
+        <p>نعم، فذمتها المالية مستقلة عن ذمة أبيها وزوجها. تبيع وتشتري وتهب وتستثمر، ولا يجب عليها الإنفاق على الأسرة، ومهرها ملك لها وحدها. وكانت خديجة رضي الله عنها مثالاً على ذلك بتجارتها.</p>
+      </article>
+      <article>
+        <h3>هل للمرأة أن تتعلم وتعمل؟</h3>
+        <p>جاء الإسلام بحق المرأة في التعلم، وعمل النساء في عهد النبوة في التجارة والتطبيب والتعليم والرواية، ضمن الضوابط الشرعية من حفظ الدين والعفاف ومراعاة حقوق الأسرة. وتفصيل الأحكام في ذلك موضع تفصيل في كتب الفقه.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- الخلاصة والمصادر -->
+<section class="end" id="sources">
+  <div class="wrap">
+    <div class="end-row">
+      <div class="end-text">
+        <svg width="44" height="12" aria-hidden="true"><use href="#diamonds"/></svg>
+        <div class="sec-head"><h2>الخلاصة</h2></div>
+        <p>كرّم الإسلام المرأة إنسانةً قبل أن يكرمها في أي دور آخر: ساوى بينها وبين الرجل في الأصل والتكليف والجزاء، وأقرّ لها الحقوق المالية والعلمية، وأوصى بالإحسان إليها بنتاً وأمّاً وزوجة، وجعل رضاها شرطاً في أخص شؤونها. وكان في التطبيق الأول للإسلام نساء شاركن في بناء المجتمع.</p>
+      </div>
+      <div class="sources">
+        <h3>المصادر</h3>
+        <ul>
+          <li>القرآن الكريم</li>
+          <li>صحيح البخاري</li>
+          <li>صحيح مسلم</li>
+          <li>سنن أبي داود وجامع الترمذي</li>
+          <li>سيرة ابن هشام والطبقات الكبرى لابن سعد</li>
+        </ul>
+        <p>الأحاديث مذكورة بنصها المختصر أو بمعناها مع عزوها لمصادرها، ويُرجع إلى الأصول عند التوثيق.</p>
+      </div>
+    </div>
+    <footer>نشاط لمقرر «الإسلام وبناء المجتمع» · فصل 481 · إعداد الطالبة: فاطمه عبدالرحمن الصايغ<br>الموضوع الثالث من سلسلة «بناء الروابط الاجتماعية والأسرية»</footer>
+  </div>
+</section>
+
+</body>
+</html>
